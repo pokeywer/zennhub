@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Roblox Joiner</title>
+</head>
+<body>
+  <h1>Click to Join Roblox Server</h1>
+  <a id="joinBtn" href="#">Join Server</a>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const placeId = urlParams.get('placeId');
+    const gameInstanceId = urlParams.get('gameInstanceId');
+
+    document.getElementById("joinBtn").href =
+      `roblox://placeID=${placeId}&gameInstanceId=${gameInstanceId}`;
+  </script>
+</body>
+</html>
